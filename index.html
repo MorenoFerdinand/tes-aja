@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajahi Tembinus - Official Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="locked">
+
+    <nav class="navbar">
+        <div class="logo">🌿 JELAJAHI TEMBINUS</div>
+        <ul class="menu">
+            <li><a href="javascript:void(0)" class="nav-link" onclick="protectedAccess('Beranda', '#beranda')">Beranda</a></li>
+            <li><a href="javascript:void(0)" class="nav-link" onclick="protectedAccess('Cerita', '#cerita')">Cerita</a></li>
+            <li><a href="javascript:void(0)" class="nav-link" onclick="protectedAccess('Konten', '#highlights')">Konten</a></li>
+            <li><a href="javascript:void(0)" class="nav-link" onclick="protectedAccess('Panduan', '#panduan')">Panduan</a></li>
+
+            <li id="login-nav">
+                <a href="javascript:void(0)" onclick="openLogin()" class="nav-link lock-btn">
+                    <i class="fas fa-lock"></i> Login
+                </a>
+            </li>
+            <li id="logout-nav" class="hidden">
+                <button onclick="location.reload()" class="btn-logout" title="Logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="beranda">
+        <div class="hero-content">
+            <div class="hero-left">
+                <p class="tagline">The Hidden Gem of Penajam Paser Utara (IKN)</p>
+                <h1 class="hero-title">TEMBINUS<span>.</span></h1>
+                <p class="subtitle">Pesona "Niagara" Kalimantan di kawasan HGU PT. ITCI Hutani Manunggal. Mahakarya alam dan teknologi ramah lingkungan.</p>
+                <div class="hero-btns">
+                    <button class="btn-primary" onclick="protectedAccess('Eksplorasi', '#highlights')">Jelajahi Sekarang</button>
+                    <button id="hero-login-btn" class="btn-outline" onclick="openLogin()"><i class="fas fa-sign-in-alt"></i> Login Member</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div id="main-content" class="hidden">
+
+        <section class="highlights" id="highlights">
+            <div class="container">
+                <h2 class="label-section">HIGHLIGHTS</h2>
+                <div class="highlight-grid">
+                    <div class="hl-card">
+                        <div class="hl-header"><i class="fas fa-tree"></i> Hutan Asli Kalimantan</div>
+                        <img src="assets/images/hutan.png" alt="Hutan">
+                        <p class="hl-desc">Eksplorasi vegetasi unik khas hutan hujan tropis...</p>
+                    </div>
+                    <div class="hl-card">
+                        <div class="hl-header"><i class="fas fa-car-side"></i> Jalanan Menantang</div>
+                        <img src="assets/images/jalanan.png" alt="Jalan">
+                        <p class="hl-desc">Medan tanah merah yang memacu adrenalin Anda...</p>
+                    </div>
+                    <div class="hl-card">
+                        <div class="hl-header"><i class="fas fa-cog"></i> Proyek IKN</div>
+                        <img src="assets/images/proyek.png" alt="Proyek">
+                        <p class="hl-desc">Pembangunan infrastruktur pendukung di sekitar...</p>
+                    </div>
+                    <div class="hl-card">
+                        <div class="hl-header"><i class="fas fa-map-marker-alt"></i> Lokasi Utama</div>
+                        <img src="assets/images/tembinus.png" alt="Tembinus">
+                        <p class="hl-desc">Titik keindahan air terjun yang memukau...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section dark-bg" id="cerita">
+            <div class="container grid-2">
+                <div class="info-text">
+                    <span class="badge">CERITA & FILOSOFI</span>
+                    <h2>Harmoni Alam & Industri</h2>
+                    <p>Air terjun Tembinus merupakan destinasi unggulan di PPU yang berada di kawasan HGU <strong>PT. ITCI Hutani Manunggal</strong>. Terletak di hutan konservasi, air terjun setinggi 25 meter ini mengalir melalui tebing batu berlapis yang
+                        tersusun rapi membentuk kolam alami.</p>
+                    <p>Bapak <strong>Surya Pratama</strong> selaku Direktur Utama menjelaskan bahwa optimalisasi air terjun ini menggunakan teknologi desain konstruksi yang ramah lingkungan sebagai bagian dari Proyek Lingkungan Hidup (PLH) untuk menjaga
+                        kualitas udara dan meningkatkan estetika daerah.</p>
+                </div>
+                <div class="info-visual">
+                    <div class="quote-box">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Kami mengalirkan air dari sungai kecil ke kolam besar menggunakan teknologi ramah lingkungan dan hemat energi."</p>
+                        <small>— Surya Pratama (Kanal YouTube Helena Lin Legi)</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section light-bg" id="panduan">
+            <div class="container">
+                <div class="text-center">
+                    <span class="badge">TRAVEL GUIDE</span>
+                    <h2 style="color: black;">Panduan Akses & Syarat</h2>
+                </div>
+                <div class="guide-grid">
+                    <div class="guide-box">
+                        <i class="fas fa-route"></i>
+                        <h4>Rute Perjalanan</h4>
+                        <p>3 jam dari Balikpapan. Melewati jalan logging selama 1 jam dan menyusuri jalan setapak sejauh 1 km.</p>
+                    </div>
+                    <div class="guide-box">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h4>Waktu Kunjungan</h4>
+                        <p>Hanya bisa dikunjungi pada hari <strong>Sabtu & Minggu</strong> untuk alasan pemeliharaan dan pengawasan rutin.</p>
+                    </div>
+                    <div class="guide-box">
+                        <i class="fas fa-shield-virus"></i>
+                        <h4>Protokol Keamanan</h4>
+                        <p>Wajib mematuhi protokol kesehatan, menjaga jarak, dan dilarang membawa barang berbahaya.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Jelajahi Tembinus. Lokasi: PPU - Kalimantan Timur.</p>
+        </footer>
+    </div>
+
+    <div class="modal-overlay" id="modalLogin">
+        <div class="login-card">
+            <button class="close-btn" onclick="closeLogin()">&times;</button>
+            <h3>Akses Portal Member</h3>
+            <form id="loginForm">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="username" placeholder="Username" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-key"></i>
+                    <input type="password" id="password" placeholder="Password" required>
+                    <i class="fas fa-eye" id="togglePassword"></i>
+                </div>
+                <button type="submit" class="btn-submit">BUKA AKSES</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
